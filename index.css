@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    outline: none;
+    border: none;
+    box-sizing: border-box;
+}
+
+.profile {
+    width: 50px;
+    display: block;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    
+
+}
+
+a{
+    text-decoration: none;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.nav-logo{
+    max-width: 100px;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.link a{
+    position: relative;
+    padding-bottom: 0.75rem;
+    color: #000000;
+}
+ /* el ::after sirve para crear una linea invisible debajo de los links para que al pasar el mouse junto al hover creen una linea de izquierda a derecha rellenando sin alterar el html   */
+.link a::after{
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 0;
+    bottom: 0;
+    left: 0;
+    background-color: #81117c;
+    transition: all 0.3s ease
+}
+
+.link a:hover::after{
+    width: 100%;
+}
+ /* en este boton lo que hice fue darle color y un hover al pasar el mouse */
+.btn{
+    padding: 0.5rem 3rem;
+    font-size: 1rem;
+    color:#fff;
+    background-color: #81117c;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover{
+   background-color: #3a0737;
+   
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 5rem 2rem;
+    position: relative;
+
+}
+
+
+header{
+    position: relative;
+    padding-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 2rem;
+}
+
+header .content h4{
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+/* esto para darle firmeza a un texto, que se vea mas grande, remarcado, usado para titulos especialmente */
+header .content h1{
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 4rem;
+
+}
+ /* recurso para hacer un efecto transparente y delineado a un span */
+header .content h1 span{
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 1px #81117c;
+}
+
+
+header .content p{
+    margin-bottom: 2rem;
+
+}
+
+
+header .image-header img{
+    max-width: 600px;
+    margin: auto;
+}
+
+
